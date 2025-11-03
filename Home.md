@@ -1,3 +1,4 @@
 Welcome to the PartyUp-Wiki wiki!
 
-**Table of Contents:**
+**Table of Contents:**  
+[Party Creation and Filtering]()
