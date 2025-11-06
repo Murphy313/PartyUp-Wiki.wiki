@@ -1,3 +1,4 @@
+Authors: Elijah Joaquim
 # Party Creation and Filtering
 ## Party Creation
 To create a party, you must first navigate to the **Create Party** tab. This tab will give you a list of elements that must be filled in:  
