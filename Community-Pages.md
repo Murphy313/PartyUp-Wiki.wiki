@@ -1,3 +1,5 @@
+Author: Jaylen Davis
+
 # Community Pages # 
 These pages allow you to make posts and comments pertaining to the different games that will be offered. To access this, you must first have an account.
 
