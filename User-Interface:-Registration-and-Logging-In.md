@@ -14,7 +14,7 @@ Before using community features or hosting parties, you'll need an account. Part
 
 ### **Steps to Register**
 
-<img width="1122" height="888" alt="image" src="https://github.com/user-attachments/assets/1553617a-4973-4e46-bc57-5dfbebdc7dc7" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/1553617a-4973-4e46-bc57-5dfbebdc7dc7" />
 
 1. **Navigate to the Sign-Up Page**  
    From the PartyUp! homepage, select **Login** in the navigation bar.  
@@ -43,7 +43,7 @@ Authentication is required to create parties, join groups, and access personaliz
 
 ### **Steps to Log In**
 
-<img width="804" height="771" alt="image" src="https://github.com/user-attachments/assets/c35f64d5-abda-4f9a-9ed8-91ef828e5dc1" />
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/c35f64d5-abda-4f9a-9ed8-91ef828e5dc1" />
 
 
 1. **Navigate to Login Page**  
