@@ -1,5 +1,8 @@
 Author: Keyton Lanier
 
+<img width="516" height="288" alt="image" src="https://github.com/user-attachments/assets/41bd12d7-d092-47b4-ad01-df892142d4f7" />
+
+
 # Parties You Are In
 If you want to find parties that you have joined or have created, you can go to the "My Parties" tab. In this tab, it will display all the parties that you have created and all the parties you have joined, separated for easier access. If you want to join or create a party, you can view it in the [Party section](https://github.com/Murphy313/PartyUp-Wiki/wiki/Party-Creation-and-Filtering) of the wiki.
 
