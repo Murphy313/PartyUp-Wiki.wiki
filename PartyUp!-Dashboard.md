@@ -1,4 +1,9 @@
+**Author: Joshua Renn**
+
 # PartyUp! Dashboard
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e38381e-4237-490b-8d2b-d11cfdb15b93" />
+
 
 The PartyUp! Dashboard is the main landing page after logging in. It gives users a quick overview of what is happening on the platform, including active parties, community activity, and shortcuts to create or manage their own posts.
 ---
