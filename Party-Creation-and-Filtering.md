@@ -1,6 +1,9 @@
 Authors: Elijah Joaquim
 # Party Creation and Filtering
 ## Party Creation
+
+<img width="360" height="492" alt="image" src="https://github.com/user-attachments/assets/ef4687a9-0717-4afb-a2a9-bb7ffee8ef40" />
+
 To create a party, you must first navigate to the **Create Party** tab. This tab will give you a list of elements that must be filled in:  
 
 - Game  
@@ -28,4 +31,7 @@ To create a party, you must first navigate to the **Create Party** tab. This tab
     There will be a menu that looks like a calendar where you can select the date and time of your party.  
   
 ## Party Filtering
+
+<img width="454" height="414" alt="image" src="https://github.com/user-attachments/assets/d8fd23f2-011e-464a-8b03-a7c8eee3224d" />
+
 You will have to navigate to the **Find Party** tab to look at listed parties. The **Find Party** tab will have a list of dropdowns that will allow you to select what is relevant to you. The available filters are Game, Platform, Region, and Roles Needed. Game, Platform, and Region filters will be done with a dropdown; Roles Needed will be done with a textbox for a keyword search.
