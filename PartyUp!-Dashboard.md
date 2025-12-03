@@ -2,9 +2,7 @@
 
 # PartyUp! Dashboard
 
-<img width="2325" height="1340" alt="image" src="https://github.com/user-attachments/assets/58c51e45-58a2-48ab-ba8f-2055a0c221ba" />
-
-
+<img width="582" height="335" alt="image" src="https://github.com/user-attachments/assets/0cbcc9a1-5877-450a-94dd-78cc254edfe0" />
 
 The PartyUp! Dashboard is the main landing page after logging in. It gives users a quick overview of what is happening on the platform, including active parties, community activity, and shortcuts to create or manage their own posts.
 ---
