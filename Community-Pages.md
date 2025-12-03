@@ -11,7 +11,5 @@ In order to access the communities, you must first go to the **Community** tab a
 ## Creating your own post ## 
 To create your own post in a community, there will be a button at the bottom of the screen of a community, where you can create your own post. Simply click that, and a box will open up, allowing you to type what you'd like others to see.
 
-
-
 ## Replying to posts/commenting ##
 To reply to posts, under each post there will be an option to reply to the post, allowing you to continue discussing the what the post was.
