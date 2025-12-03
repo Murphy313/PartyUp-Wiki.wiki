@@ -5,6 +5,9 @@ The user profile page allows players to personalize their profile on the PartyUp
 # Navigation #
 To access your user profile, first navigate to the profile tab on the top of the navigation bar. When you access the profile page, you will see on the left an overview of your profile. You can click the "View Public Profile" button to see how your profile appears to other users. On the right side of the web is the "About You" section, which contains ways to customize your profile to your liking.  
 
+<img width="452" height="445" alt="image" src="https://github.com/user-attachments/assets/e17e2c9e-9c30-4685-abff-690171365f0b" />
+
+
 # Updating Profile Information #
 The User Profile page offers editable fields where the user can update their gaming information. These fields include:
 ## Display Name and Username ##
